@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ಸಂಸ್ಕೃತ ಶಬ್ದ ಮತ್ತು ಧಾತು ರೂಪಗಳು | Sanskrit Shabda & Dhatu Portal</title>
+    <title>ಸಂಸ್ಕೃತ ಶಬ್ದ ರೂಪಗಳು | Sanskrit Shabda Learning Portal</title>
     <!-- Google Fonts for Kannada & Devanagari -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -238,11 +238,6 @@
             box-shadow: 0 4px 12px rgba(128, 0, 0, 0.24);
         }
 
-        .tab-btn.dhatu-tab.active {
-            background: linear-gradient(135deg, #581C87, var(--maroon-main));
-            border-color: #F59E0B;
-        }
-
         .search-wrapper {
             position: relative;
             flex: 1 1 240px;
@@ -276,44 +271,6 @@
             border-color: var(--saffron-main);
             box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.15);
             background: #FFFFFF;
-        }
-
-        /* Dhatu Sub-Selector Bar */
-        .dhatu-sub-bar {
-            margin-top: 14px;
-            padding-top: 14px;
-            border-top: 1px dashed #FCD34D;
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .dhatu-label {
-            font-size: 0.82rem;
-            font-weight: 700;
-            color: var(--maroon-main);
-            margin-right: 4px;
-        }
-
-        .sub-tab-btn {
-            border: 1px solid #FDBA74;
-            background: #FFF7ED;
-            color: #7C2D12;
-            padding: 6px 13px;
-            border-radius: 10px;
-            font-family: inherit;
-            font-size: 0.84rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.2s;
-        }
-
-        .sub-tab-btn.active {
-            background: var(--saffron-main);
-            color: #FFFFFF;
-            border-color: var(--saffron-main);
-            box-shadow: 0 2px 6px rgba(194, 65, 12, 0.25);
         }
 
         /* Active Word Banner */
@@ -801,7 +758,7 @@
             <div class="brand-box">
                 <div class="brand-emblem" aria-hidden="true">🕉️</div>
                 <div>
-                    <h1 id="mainHeaderTitle" class="brand-title">ಸಂಸ್ಕೃತ ಶಬ್ದ ಮತ್ತು ಧಾತು ರೂಪಗಳು</h1>
+                    <h1 id="mainHeaderTitle" class="brand-title">ಸಂಸ್ಕೃತ ಶಬ್ದ ರೂಪಗಳು</h1>
                     <p id="mainHeaderSubtitle" class="brand-subtitle">ಕನ್ನಡ ಅರ್ಥ ಮತ್ತು ವ್ಯಾಕರಣ ವಿವರಣೆಯೊಂದಿಗೆ</p>
                 </div>
             </div>
@@ -833,7 +790,7 @@
     <!-- Main Content Area -->
     <main class="main-container">
 
-        <!-- Shabda & Dhatu Tabs + Search Bar -->
+        <!-- Shabda Tabs + Search Bar -->
         <section class="control-card">
             <div class="control-top-row">
                 <div class="category-tabs" id="categoryTabs">
@@ -842,14 +799,8 @@
 
                 <div class="search-wrapper">
                     <span class="search-icon">🔍</span>
-                    <input type="text" id="searchInput" class="search-input" oninput="handleSearch()" placeholder="ಶಬ್ದ / ಧಾತು / ಅರ್ಥ ಹುಡುಕಿ...">
+                    <input type="text" id="searchInput" class="search-input" oninput="handleSearch()" placeholder="ಶಬ್ದ / ವಿಭಕ್ತಿ / ಅರ್ಥ ಹುಡುಕಿ...">
                 </div>
-            </div>
-
-            <!-- Sub-selector for Dhatu (visible only when Dhatu tab is selected) -->
-            <div id="dhatuSubSelector" class="dhatu-sub-bar hidden">
-                <span class="dhatu-label" id="dhatuSelectLabel">ಧಾತು ಆಯ್ಕೆ (Select Dhatu):</span>
-                <div id="dhatuSubTabs" style="display:flex; flex-wrap:wrap; gap:8px;"></div>
             </div>
         </section>
 
@@ -944,7 +895,7 @@
         <section class="guide-card">
             <div class="guide-header" onclick="toggleGrammarGuide()">
                 <h3 id="grammarGuideTitle" class="guide-title">
-                    <span>📖</span> ವಿಭಕ್ತಿ, ಕಾರಕ ಮತ್ತು ಲಕಾರ ಪರಿಚಯ (Grammar Guide)
+                    <span>📖</span> ವಿಭಕ್ತಿ ಮತ್ತು ಕಾರಕ ಪರಿಚಯ (Grammar Guide)
                 </h3>
                 <span id="guideToggleArrow" style="font-weight:700; color:#800000;">▼</span>
             </div>
@@ -958,7 +909,7 @@
     <!-- Footer -->
     <footer class="app-footer">
         <p id="footerLine1">ಸಂಸ್ಕೃತ ಸುಭಾಷಿತಃ | ಸಂಸ್ಕೃತ ಭಾಷಾ ಕಲಿಕಾ ಸಾಹಿತ್ಯ</p>
-        <p class="footer-sub">Samskrita Shabda & Dhatu Forms in Kannada & Devanagari Script with Kannada Meanings</p>
+        <p class="footer-sub">Samskrita Shabda Forms in Kannada & Devanagari Script with Kannada Meanings</p>
     </footer>
 
     <!-- Application Data & Logic -->
@@ -1159,124 +1110,93 @@
                         plural: { kn: 'ಶಂಭುಷು', sa: 'शम्भुषु' }, pluralM: 'ಎಲ್ಲಾ ಶಂಭುಗಳಲ್ಲಿ'
                     }
                 ]
-            }
-        ];
-
-        // 2. Dhatu (Verb Conjugation) Data - Lat Lakarah
-        const dhatuData = [
-            {
-                id: 'bhu_lat',
-                type: 'dhatu',
-                tabName: { kn: 'ಭೂ ಧಾತು (ಭವತಿ)', sa: 'भू धातुः (भवति)' },
-                subTitle: { kn: 'ಭೂ (ಸತ್ತಾಯಾಮ್) ಧಾತುಃ - ಲಟ್ ಲಕಾರಃ (ವರ್ತಮಾನ ಕಾಲ)', sa: 'भू (सत्तायाम्) धातुः - लट् लकारः (वर्तमान कालः)' },
-                meta: 'Bhū Dhātu (To be / exist) - Laṭ Lakāraḥ (Present Tense - Parasmaipada)',
-                forms: [
-                    {
-                        vibhakti: { kn: 'ಪ್ರಥಮ ಪುರುಷಃ', sa: 'प्रथम पुरुषः' },
-                        karaka: { kn: '3rd Person (ಅವನು/ಅವಳು/ಅದು)', sa: '3rd Person (सः / सा / तत्)' },
-                        singular: { kn: 'ಭವತಿ', sa: 'भवति' }, singularM: 'ಆಗುತ್ತಾನೆ / ಇರುತ್ತಾನೆ',
-                        dual: { kn: 'ಭವತಃ', sa: 'भवतः' }, dualM: 'ಇಬ್ಬರು ಆಗುತ್ತಾರೆ / ಇರುತ್ತಾರೆ',
-                        plural: { kn: 'ಭವಂತಿ', sa: 'भवन्ति' }, pluralM: 'ಎಲ್ಲರೂ ಆಗುತ್ತಾರೆ / ಇರುತ್ತಾರೆ'
-                    },
-                    {
-                        vibhakti: { kn: 'ಮಧ್ಯಮ ಪುರುಷಃ', sa: 'मध्यम पुरुषः' },
-                        karaka: { kn: '2nd Person (ನೀನು)', sa: '2nd Person (त्वम्)' },
-                        singular: { kn: 'ಭವಸಿ', sa: 'भवसि' }, singularM: 'ನೀನು ಆಗುತ್ತೀಯೆ / ಇರುತ್ತೀಯೆ',
-                        dual: { kn: 'ಭವಥಃ', sa: 'भवथः' }, dualM: 'ನೀವಿಬ್ಬರು ಆಗುತ್ತೀರಿ / ಇರುತ್ತೀರಿ',
-                        plural: { kn: 'ಭವಥ', sa: 'भवथ' }, pluralM: 'ನೀವೆಲ್ಲರೂ ಆಗುತ್ತೀರಿ / ಇರುತ್ತೀರಿ'
-                    },
-                    {
-                        vibhakti: { kn: 'ಉತ್ತಮ ಪುರುಷಃ', sa: 'उत्तम पुरुषः' },
-                        karaka: { kn: '1st Person (ನಾನು)', sa: '1st Person (अहम्)' },
-                        singular: { kn: 'ಭವಾಮಿ', sa: 'भवामि' }, singularM: 'ನಾನು ಆಗುತ್ತೇನೆ / ಇರುತ್ತೇನೆ',
-                        dual: { kn: 'ಭವಾವಃ', sa: 'भवावः' }, dualM: 'ನಾವಿಬ್ಬರು ಆಗುತ್ತೇವೆ / ಇರುತ್ತೇವೆ',
-                        plural: { kn: 'ಭವಾಮಃ', sa: 'भवामः' }, pluralM: 'ನಾವೆಲ್ಲರೂ ಆಗುತ್ತೇವೆ / ಇರುತ್ತೇವೆ'
-                    }
-                ]
             },
             {
-                id: 'gam_lat',
-                type: 'dhatu',
-                tabName: { kn: 'ಗಮ್ ಧಾತು (ಗಚ್ಛತಿ)', sa: 'गम् धातुः (गच्छति)' },
-                subTitle: { kn: 'ಗಮ್ (ಗತೌ) ಧಾತುಃ - ಲಟ್ ಲಕಾರಃ (ವರ್ತಮಾನ ಕಾಲ)', sa: 'गम् (गतौ) धातुः - लट् लकारः (वर्तमान कालः)' },
-                meta: 'Gam Dhātu (To go) - Laṭ Lakāraḥ (Present Tense - Parasmaipada)',
+                id: 'dhatru',
+                type: 'shabda',
+                name: { kn: 'ಧಾತೃಶಬ್ದಃ', sa: 'धातृशब्दः' },
+                subTitle: { kn: 'ಋಕಾರಾಂತಃ ಸ್ತ್ರೀಲಿಂಗಃ ಧಾತೃಶಬ್ದಃ', sa: 'ऋकारान्तः स्त्रीलिङ्गः धातृशब्दः' },
+                meta: "Ṛkārāntaḥ Strīliṅgaḥ Dhātṛ-śabdaḥ (Feminine ending in 'ṛ' — ಸೃಷ್ಟಿಕರ್ತೆ / ಪೋಷಕಿ)",
                 forms: [
                     {
-                        vibhakti: { kn: 'ಪ್ರಥಮ ಪುರುಷಃ', sa: 'प्रथम पुरुषः' },
-                        karaka: { kn: '3rd Person (ಅವನು/ಅವಳು/ಅದು)', sa: '3rd Person (सः / सा / तत्)' },
-                        singular: { kn: 'ಗಚ್ಛತಿ', sa: 'गच्छति' }, singularM: 'ಹೋಗುತ್ತಾನೆ / ಹೋಗುತ್ತಾಳೆ',
-                        dual: { kn: 'ಗಚ್ಛತಃ', sa: 'गच्छतः' }, dualM: 'ಇಬ್ಬರು ಹೋಗುತ್ತಾರೆ',
-                        plural: { kn: 'ಗಚ್ಛಂತಿ', sa: 'गच्छन्ति' }, pluralM: 'ಎಲ್ಲರೂ ಹೋಗುತ್ತಾರೆ'
+                        vibhakti: { kn: 'ಪ್ರಥಮಾ', sa: 'प्रथमा' },
+                        karaka: { kn: 'ಕರ್ತೃ - Subject', sa: 'कर्तृ - Subject' },
+                        singular: { kn: 'ಧಾತಾ', sa: 'धाता' }, singularM: 'ಧಾತ್ರಿಯು',
+                        dual: { kn: 'ಧಾತರೌ', sa: 'धातारौ' }, dualM: 'ಇಬ್ಬರು ಧಾತ್ರಿಯರು',
+                        plural: { kn: 'ಧಾತರಃ', sa: 'धातारः' }, pluralM: 'ಎಲ್ಲಾ ಧಾತ್ರಿಯರು'
                     },
                     {
-                        vibhakti: { kn: 'ಮಧ್ಯಮ ಪುರುಷಃ', sa: 'मध्यम पुरुषः' },
-                        karaka: { kn: '2nd Person (ನೀನು)', sa: '2nd Person (त्वम्)' },
-                        singular: { kn: 'ಗಚ್ಛಸಿ', sa: 'गच्छसि' }, singularM: 'ನೀನು ಹೋಗುತ್ತೀಯೆ',
-                        dual: { kn: 'ಗಚ್ಛಥಃ', sa: 'गच्छथः' }, dualM: 'ನೀವಿಬ್ಬರು ಹೋಗುತ್ತೀರಿ',
-                        plural: { kn: 'ಗಚ್ಛಥ', sa: 'गच्छथ' }, pluralM: 'ನೀವೆಲ್ಲರೂ ಹೋಗುತ್ತೀರಿ'
+                        vibhakti: { kn: 'ಸಂಬೋಧನಾ ಪ್ರಥಮಾ', sa: 'सम्बोधना प्रथमा' },
+                        karaka: { kn: 'ಸಂಬೋಧನೆ - Addressing', sa: 'सम्बोधनम् - Addressing' },
+                        singular: { kn: 'ಹೇ ಧಾತಃ', sa: 'हे धातः' }, singularM: 'ಎಲೈ ಧಾತ್ರಿಯೇ!',
+                        dual: { kn: 'ಹೇ ಧಾತರೌ', sa: 'हे धातारौ' }, dualM: 'ಎಲೈ ಇಬ್ಬರು ಧಾತ್ರಿಯರೇ!',
+                        plural: { kn: 'ಹೇ ಧಾತರಃ', sa: 'हे धातारः' }, pluralM: 'ಎಲೈ ಎಲ್ಲಾ ಧಾತ್ರಿಯರೇ!'
                     },
                     {
-                        vibhakti: { kn: 'ಉತ್ತಮ ಪುರುಷಃ', sa: 'उत्तम पुरुषः' },
-                        karaka: { kn: '1st Person (ನಾನು)', sa: '1st Person (अहम्)' },
-                        singular: { kn: 'ಗಚ್ಛಾಮಿ', sa: 'गच्छामि' }, singularM: 'ನಾನು ಹೋಗುತ್ತೇನೆ',
-                        dual: { kn: 'ಗಚ್ಛಾವಃ', sa: 'गच्छावः' }, dualM: 'ನಾವಿಬ್ಬರು ಹೋಗುತ್ತೇವೆ',
-                        plural: { kn: 'ಗಚ್ಛಾಮಃ', sa: 'गच्छामः' }, pluralM: 'ನಾವೆಲ್ಲರೂ ಹೋಗುತ್ತೇವೆ'
-                    }
-                ]
-            },
-            {
-                id: 'path_lat',
-                type: 'dhatu',
-                tabName: { kn: 'ಪಠ್ ಧಾತು (ಪಠತಿ)', sa: 'पठ् धातुः (पठति)' },
-                subTitle: { kn: 'ಪಠ್ (ವ್ಯಕ್ತಾಯಾಂ ವಾಚಿ) ಧಾತುಃ - ಲಟ್ ಲಕಾರಃ (ವರ್ತಮಾನ ಕಾಲ)', sa: 'पठ् (व्यक्तायां वाचि) धातुः - लट् लकारः (वर्तमान कालः)' },
-                meta: 'Paṭh Dhātu (To read / study) - Laṭ Lakāraḥ (Present Tense - Parasmaipada)',
-                forms: [
-                    {
-                        vibhakti: { kn: 'ಪ್ರಥಮ ಪುರುಷಃ', sa: 'प्रथम पुरुषः' },
-                        karaka: { kn: '3rd Person (ಅವನು/ಅವಳು/ಅದು)', sa: '3rd Person (सः / सा / तत्)' },
-                        singular: { kn: 'ಪಠತಿ', sa: 'पठति' }, singularM: 'ಓದುತ್ತಾನೆ / ಓದುತ್ತಾಳೆ',
-                        dual: { kn: 'ಪಠತಃ', sa: 'पठतः' }, dualM: 'ಇಬ್ಬರು ಓದುತ್ತಾರೆ',
-                        plural: { kn: 'ಪಠಂತಿ', sa: 'पठन्ति' }, pluralM: 'ಎಲ್ಲರೂ ಓದುತ್ತಾರೆ'
+                        vibhakti: { kn: 'ದ್ವಿತೀಯಾ', sa: 'द्वितीया' },
+                        karaka: { kn: 'ಕರ್ಮ - Object', sa: 'कर्म - Object' },
+                        singular: { kn: 'ಧಾತರಮ್', sa: 'धातारम्' }, singularM: 'ಧಾತ್ರಿಯನ್ನು',
+                        dual: { kn: 'ಧಾತರೌ', sa: 'धातारौ' }, dualM: 'ಇಬ್ಬರು ಧಾತ್ರಿಯರನ್ನು',
+                        plural: { kn: 'ಧಾತೄಃ', sa: 'धातॄः' }, pluralM: 'ಎಲ್ಲಾ ಧಾತ್ರಿಯರನ್ನು'
                     },
                     {
-                        vibhakti: { kn: 'ಮಧ್ಯಮ ಪುರುಷಃ', sa: 'मध्यम पुरुषः' },
-                        karaka: { kn: '2nd Person (ನೀನು)', sa: '2nd Person (त्वम्)' },
-                        singular: { kn: 'ಪಠಸಿ', sa: 'पठसि' }, singularM: 'ನೀನು ಓದುತ್ತೀಯೆ',
-                        dual: { kn: 'ಪಠಥಃ', sa: 'पठथः' }, dualM: 'ನೀವಿಬ್ಬರು ಓದುತ್ತೀರಿ',
-                        plural: { kn: 'ಪಠಥ', sa: 'पठथ' }, pluralM: 'ನೀವೆಲ್ಲರೂ ಓದುತ್ತೀರಿ'
+                        vibhakti: { kn: 'ತೃತೀಯಾ', sa: 'तृतीया' },
+                        karaka: { kn: 'ಕರಣ - By / With', sa: 'करणम् - By / With' },
+                        singular: { kn: 'ಧಾತ್ರಾ', sa: 'धात्रा' }, singularM: 'ಧಾತ್ರಿಯಿಂದ / ಧಾತ್ರಿಯೊಡನೆ',
+                        dual: { kn: 'ಧಾತೃಭ್ಯಾಮ್', sa: 'धातृभ्याम्' }, dualM: 'ಇಬ್ಬರು ಧಾತ್ರಿಯರಿಂದ',
+                        plural: { kn: 'ಧಾತೃಭಿಃ', sa: 'धातृभिः' }, pluralM: 'ಎಲ್ಲಾ ಧಾತ್ರಿಯರಿಂದ'
                     },
                     {
-                        vibhakti: { kn: 'ಉತ್ತಮ ಪುರುಷಃ', sa: 'उत्तम पुरुषः' },
-                        karaka: { kn: '1st Person (ನಾನು)', sa: '1st Person (अहम्)' },
-                        singular: { kn: 'ಪಠಾಮಿ', sa: 'पठामि' }, singularM: 'ನಾನು ಓದುತ್ತೇನೆ',
-                        dual: { kn: 'ಪಠಾವಃ', sa: 'पठावः' }, dualM: 'ನಾವಿಬ್ಬರು ಓದುತ್ತೇವೆ',
-                        plural: { kn: 'ಪಠಾಮಃ', sa: 'पठामः' }, pluralM: 'ನಾವೆಲ್ಲರೂ ಓದುತ್ತೇವೆ'
+                        vibhakti: { kn: 'ಚತುರ್ಥೀ', sa: 'चतुर्थी' },
+                        karaka: { kn: 'ಸಂಪ್ರದಾನ - For / To', sa: 'सम्प्रदानम् - For / To' },
+                        singular: { kn: 'ಧಾತ್ರೇ', sa: 'धात्रे' }, singularM: 'ಧಾತ್ರಿಗಾಗಿ / ಧಾತ್ರಿಗೆ',
+                        dual: { kn: 'ಧಾತೃಭ್ಯಾಮ್', sa: 'धातृभ्याम्' }, dualM: 'ಇಬ್ಬರು ಧಾತ್ರಿಯರಿಗಾಗಿ',
+                        plural: { kn: 'ಧಾತೃಭ್ಯಃ', sa: 'धातृभ्यः' }, pluralM: 'ಎಲ್ಲಾ ಧಾತ್ರಿಯರಿಗಾಗಿ'
+                    },
+                    {
+                        vibhakti: { kn: 'ಪಂಚಮೀ', sa: 'पञ्चमी' },
+                        karaka: { kn: 'ಅಪಾದಾನ - From', sa: 'अपादानम् - From' },
+                        singular: { kn: 'ಧಾತುಃ', sa: 'धातुः' }, singularM: 'ಧಾತ್ರಿಯಿಂದ / ಧಾತ್ರಿಯ ದೆಸೆಯಿಂದ',
+                        dual: { kn: 'ಧಾತೃಭ್ಯಾಮ್', sa: 'धातृभ्याम्' }, dualM: 'ಇಬ್ಬರು ಧಾತ್ರಿಯರಿಂದ',
+                        plural: { kn: 'ಧಾತೃಭ್ಯಃ', sa: 'धातृभ्यः' }, pluralM: 'ಎಲ್ಲಾ ಧಾತ್ರಿಯರಿಂದ'
+                    },
+                    {
+                        vibhakti: { kn: 'ಷಷ್ಠೀ', sa: 'षष्ठी' },
+                        karaka: { kn: 'ಸಂಬಂಧ - Of / \'s', sa: 'सम्बन्धः - Of / \'s' },
+                        singular: { kn: 'ಧಾತುಃ', sa: 'धातुः' }, singularM: 'ಧಾತ್ರಿಯ / ಧಾತ್ರಿಯದ್ದು',
+                        dual: { kn: 'ಧಾತ್ರೋಃ', sa: 'धात्रोः' }, dualM: 'ಇಬ್ಬರು ಧಾತ್ರಿಯರ',
+                        plural: { kn: 'ಧಾತೄಣಾಮ್', sa: 'धातॄणाम्' }, pluralM: 'ಎಲ್ಲಾ ಧಾತ್ರಿಯರ'
+                    },
+                    {
+                        vibhakti: { kn: 'ಸಪ್ತಮೀ', sa: 'सप्तमी' },
+                        karaka: { kn: 'ಅಧಿಕರಣ - In / On / At', sa: 'अधिकरणम् - In / On / At' },
+                        singular: { kn: 'ಧಾತರಿ', sa: 'धातरि' }, singularM: 'ಧಾತ್ರಿಯಲ್ಲಿ',
+                        dual: { kn: 'ಧಾತ್ರೋಃ', sa: 'धात्रोः' }, dualM: 'ಇಬ್ಬರು ಧಾತ್ರಿಯರಲ್ಲಿ',
+                        plural: { kn: 'ಧಾತೃಷು', sa: 'धातृषु' }, pluralM: 'ಎಲ್ಲಾ ಧಾತ್ರಿಯರಲ್ಲಿ'
                     }
                 ]
             }
         ];
 
-        // 3. UI Labels for Kannada and Sanskrit Devanagari
+        // 2. UI Labels for Kannada and Sanskrit Devanagari
         const uiLabels = {
             kn: {
-                mainTitle: 'ಸಂಸ್ಕೃತ ಶಬ್ದ ಮತ್ತು ಧಾತು ರೂಪಗಳು',
+                mainTitle: 'ಸಂಸ್ಕೃತ ಶಬ್ದ ರೂಪಗಳು',
                 mainSub: 'ಕನ್ನಡ ಅರ್ಥ ಮತ್ತು ವ್ಯಾಕರಣ ವಿವರಣೆಯೊಂದಿಗೆ',
                 tableBtn: 'ಒಂದೊಂದಾಗಿ',
                 allBtn: 'ಎಲ್ಲಾ ಕೋಷ್ಟಕಗಳು',
                 cardBtn: 'ಅಭ್ಯಾಸ',
                 hideMeaning: 'ಅರ್ಥ ಮುಚ್ಚು',
                 showMeaning: 'ಅರ್ಥ ತೋರಿಸು',
-                dhatuTab: 'ಧಾತು ರೂಪಗಳು',
-                dhatuSelect: 'ಧಾತು ಆಯ್ಕೆ (Select Dhatu):',
+                searchPlaceholder: 'ಶಬ್ದ / ವಿಭಕ್ತಿ / ಅರ್ಥ ಹುಡುಕಿ...',
                 playAll: 'ಎಲ್ಲಾ ಪದಗಳನ್ನು ಆಲಿಸಿ (Play All)',
                 playing: 'ಆಲಿಸಲಾಗುತ್ತಿದೆ...',
                 stopAll: 'ನಿಲ್ಲಿಸಿ',
                 colVibhakti: 'ವಿಭಕ್ತಿಃ (Vibhakti) & ಕಾರಕ',
-                colPurusha: 'ಪುರುಷಃ (Purusha) & ಕರ್ತೃ',
                 colSing: 'ಏಕವಚನಮ್ (Singular)',
                 colDual: 'ದ್ವಿವಚನಮ್ (Dual)',
                 colPlur: 'ಬಹುವಚನಮ್ (Plural)',
-                grammarTitle: 'ವಿಭಕ್ತಿ, ಕಾರಕ ಮತ್ತು ಲಕಾರ ಪರಿಚಯ (Grammar Guide)',
+                grammarTitle: 'ವಿಭಕ್ತಿ ಮತ್ತು ಕಾರಕ ಪರಿಚಯ (Grammar Guide)',
                 guideItems: [
                     ['ಪ್ರಥಮಾ:', 'ಕರ್ತೃ (Subject)'],
                     ['ಸಂಬೋಧನಾ:', 'ಸಂಬೋಧನೆ (Addressing - ಓ!)'],
@@ -1289,24 +1209,22 @@
                 ]
             },
             sa: {
-                mainTitle: 'संस्कृत शब्द-धातु रूपाणि',
+                mainTitle: 'संस्कृत शब्दरूपाणि',
                 mainSub: 'कन्नड-अर्थेन व्याकरण-विवरणेन च सह',
                 tableBtn: 'एकैकशः',
                 allBtn: 'सर्वाणि कोष्ठकानि',
                 cardBtn: 'अभ्यासः',
                 hideMeaning: 'अर्थं गोपयतु',
                 showMeaning: 'अर्थं दर्शयतु',
-                dhatuTab: 'धातुरूपाणि',
-                dhatuSelect: 'धातुचयनम् (Select Dhatu):',
+                searchPlaceholder: 'शब्दं / विभक्तिं / अर्थं अन्विष्यतु...',
                 playAll: 'सर्वान् शब्दान् शृणोतु (Play All)',
                 playing: 'श्रावयति...',
                 stopAll: 'विरमतु',
                 colVibhakti: 'विभक्तिः कारकं च',
-                colPurusha: 'पुरुषः कर्ता च',
                 colSing: 'एकवचनम् (Singular)',
                 colDual: 'द्विवचनम् (Dual)',
                 colPlur: 'बहुवचनम् (Plural)',
-                grammarTitle: 'विभक्ति-कारक-पुरुष परिचयः (Grammar Guide)',
+                grammarTitle: 'विभक्ति-कारक परिचयः (Grammar Guide)',
                 guideItems: [
                     ['प्रथमा:', 'कर्तृ (Subject)'],
                     ['सम्बोधना:', 'सम्बोधनम् (Addressing - हे!)'],
@@ -1322,8 +1240,7 @@
 
         // App State
         let currentScript = 'kn'; // 'kn' or 'sa'
-        let activeCategory = 'rama'; // 'rama', 'hari', 'shambhu', or 'dhatu'
-        let activeDhatuIndex = 0;
+        let activeCategory = 'rama'; // 'rama', 'hari', 'shambhu', or 'dhatru'
         let showMeanings = true;
         let viewMode = 'table'; // 'table', 'all', or 'flashcard'
         let currentFlashcardIdx = 0;
@@ -1343,9 +1260,6 @@
         });
 
         function getCurrentItem() {
-            if (activeCategory === 'dhatu') {
-                return dhatuData[activeDhatuIndex];
-            }
             return shabdaData.find(s => s.id === activeCategory) || shabdaData[0];
         }
 
@@ -1367,7 +1281,7 @@
             document.getElementById('allBtnText').innerText = labels.allBtn;
             document.getElementById('cardBtnText').innerText = labels.cardBtn;
             document.getElementById('toggleText').innerText = showMeanings ? labels.hideMeaning : labels.showMeaning;
-            document.getElementById('dhatuSelectLabel').innerText = labels.dhatuSelect;
+            document.getElementById('searchInput').placeholder = labels.searchPlaceholder;
             document.getElementById('playAllText').innerText = isPlayingAll ? labels.playing : labels.playAll;
             document.getElementById('stopAllText').innerText = labels.stopAll;
 
@@ -1381,9 +1295,8 @@
 
         function renderTabs() {
             const tabsContainer = document.getElementById('categoryTabs');
-            const labels = uiLabels[currentScript];
 
-            const shabdaButtons = shabdaData.map(data => {
+            tabsContainer.innerHTML = shabdaData.map(data => {
                 const isActive = activeCategory === data.id && viewMode !== 'all';
                 return `
                     <button class="tab-btn ${isActive ? 'active' : ''}" onclick="selectCategory('${data.id}')">
@@ -1391,27 +1304,6 @@
                     </button>
                 `;
             }).join('');
-
-            const isDhatuActive = activeCategory === 'dhatu' && viewMode !== 'all';
-            const dhatuButton = `
-                <button class="tab-btn dhatu-tab ${isDhatuActive ? 'active' : ''}" onclick="selectCategory('dhatu')">
-                    <span>⚡</span> ${labels.dhatuTab}
-                </button>
-            `;
-
-            tabsContainer.innerHTML = shabdaButtons + dhatuButton;
-
-            const dhatuSubSec = document.getElementById('dhatuSubSelector');
-            if (activeCategory === 'dhatu' && viewMode !== 'all') {
-                dhatuSubSec.classList.remove('hidden');
-                document.getElementById('dhatuSubTabs').innerHTML = dhatuData.map((d, idx) => `
-                    <button class="sub-tab-btn ${idx === activeDhatuIndex ? 'active' : ''}" onclick="selectDhatu(${idx})">
-                        ${d.tabName[currentScript]}
-                    </button>
-                `).join('');
-            } else {
-                dhatuSubSec.classList.add('hidden');
-            }
         }
 
         function selectCategory(catId) {
@@ -1423,15 +1315,6 @@
                 setViewMode('table');
                 return;
             }
-            renderTabs();
-            renderActiveWord();
-        }
-
-        function selectDhatu(idx) {
-            stopPlayAll();
-            activeDhatuIndex = idx;
-            currentFlashcardIdx = 0;
-            isFlashcardFlipped = false;
             renderTabs();
             renderActiveWord();
         }
@@ -1450,11 +1333,10 @@
             }
         }
 
-        function buildTableHeaderHTML(itemType) {
+        function buildTableHeaderHTML() {
             const labels = uiLabels[currentScript];
-            const firstCol = itemType === 'dhatu' ? labels.colPurusha : labels.colVibhakti;
             return `
-                <th>${firstCol}</th>
+                <th>${labels.colVibhakti}</th>
                 <th>${labels.colSing}</th>
                 <th>${labels.colDual}</th>
                 <th>${labels.colPlur}</th>
@@ -1528,15 +1410,14 @@
         }
 
         function renderSingleTable(item) {
-            document.getElementById('tableHeaderRow').innerHTML = buildTableHeaderHTML(item.type);
+            document.getElementById('tableHeaderRow').innerHTML = buildTableHeaderHTML();
             document.getElementById('shabdaTableBody').innerHTML = buildTableRowsHTML(item, 'main');
         }
 
         function renderAllTables() {
             const container = document.getElementById('allTablesViewSection');
-            const allItems = [...shabdaData, ...dhatuData];
 
-            container.innerHTML = allItems.map((item, i) => `
+            container.innerHTML = shabdaData.map((item, i) => `
                 <div class="table-card">
                     <div class="all-table-header">
                         <div>
@@ -1550,7 +1431,7 @@
                     <div class="table-scroll">
                         <table class="shabda-table">
                             <thead>
-                                <tr>${buildTableHeaderHTML(item.type)}</tr>
+                                <tr>${buildTableHeaderHTML()}</tr>
                             </thead>
                             <tbody>
                                 ${buildTableRowsHTML(item, 'all-' + i)}
@@ -1570,7 +1451,7 @@
             isFlashcardFlipped = false;
             updateFlashcardVisualState();
 
-            const itemTitle = item.type === 'dhatu' ? item.tabName[currentScript] : item.name[currentScript];
+            const itemTitle = item.name[currentScript];
             document.getElementById('fcVibhakti').innerText = `${form.vibhakti[currentScript]} - (${form.karaka[currentScript]})`;
             document.getElementById('fcTitle').innerText = `${itemTitle} — ${form.vibhakti[currentScript]}`;
 
@@ -1716,8 +1597,7 @@
 
         function playSpecificItem(itemId, tablePrefix) {
             stopPlayAll();
-            const allItems = [...shabdaData, ...dhatuData];
-            const item = allItems.find(x => x.id === itemId);
+            const item = shabdaData.find(x => x.id === itemId);
             if (item) {
                 startQueuePlayback(item, tablePrefix);
             }
